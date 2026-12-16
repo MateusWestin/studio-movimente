@@ -53,23 +53,41 @@
 <section class="hero" id="inicio">
   <div class="hero-texto">
     <p class="local">Studio de pilates e estética · Bragança Paulista</p>
-    <h1 class="split">Alívio da dor, <em>corpo em</em> <strong>movimento.</strong></h1>
-    <p class="hero-sub">Pilates terapêutico conduzido por fisioterapeuta e estética de resultados, num estúdio pequeno, iluminado e feito pra você se sentir em casa desde a primeira aula.</p>
-    <div class="hero-acoes">
-      <a class="btn" data-wa="Oi, Movimente! Quero começar o Pilates em janeiro. Como funciona pra agendar?" href="#">
-        <svg aria-hidden="true"><use href="#wa"/></svg>Quero começar em janeiro
-      </a>
-      <a class="link-sub" href="#pilates">Conhecer as aulas</a>
+    <div class="hero-titulo">
+    <h1 class="split">Alívio da dor, corpo em <strong>movimento.</strong></h1>
+    <ul class="hero-icones" aria-label="Pilates, estética e acolhimento">
+      <li title="Pilates"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 7.5v6M12 9.5 6 7M12 9.5l6-2.5M12 13.5l-4 6.5M12 13.5l5 2.5-1 4"/></svg></li>
+      <li title="Estética"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.6 3.9 2.1 5.4 6 6-3.9.6-5.4 2.1-6 6-.6-3.9-2.1-5.4-6-6 3.9-.6 5.4-2.1 6-6Z"/><path d="M18.5 15.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5Z"/></svg></li>
+      <li title="Acolhimento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></li>
+    </ul>
     </div>
+    <p class="hero-sub">Pilates terapêutico com fisioterapeuta e estética de resultados, num estúdio pequeno e acolhedor.</p>
+    <a class="pilula" data-wa="Oi, Movimente! Quero começar o Pilates em janeiro. Como funciona pra agendar?" href="#">
+      <span class="pilula-num"><svg aria-hidden="true"><use href="#wa"/></svg>(11) 97406-6804</span>
+      <span class="pilula-btn">Quero começar em janeiro</span>
+    </a>
   </div>
-  <figure class="hero-foto">
-    <div class="cortina"><img src="assets/hero-cadillac.jpg" alt="Aluna fazendo exercício suspensa no Cadillac com bola lilás, diante da parede com o logo dourado da Movimente" width="1077" height="1424" fetchpriority="high"></div>
-    <figcaption class="selo">
-      <span class="selo-nota">5,0</span>
-      <span class="estrelas" aria-hidden="true">★★★★★</span>
-      <span>56 avaliações no Google</span>
+
+  <div class="hero-cena">
+  <p class="palavra-gigante" aria-hidden="true"><span>movimente</span></p>
+  <figure class="hero-figura">
+    <img src="assets/aluna-recorte.webp" alt="Aluna da Movimente em equilíbrio numa perna só, erguendo uma bola lilás acima da cabeça" width="546" height="1500" fetchpriority="high">
+    <figcaption class="pontos">
+      <span class="ponto" style="--x:27%;--y:5%"><i></i><svg viewBox="0 0 120 40" preserveAspectRatio="none"><polyline points="0,40 30,2 120,2" pathLength="1"/></svg><b>Ombros soltos,<br>postura em dia</b></span>
+      <span class="ponto" style="--x:44%;--y:46%"><i></i><svg viewBox="0 0 120 40" preserveAspectRatio="none"><polyline points="0,40 30,2 120,2" pathLength="1"/></svg><b>Centro forte,<br>coluna protegida</b></span>
+      <span class="ponto" style="--x:68%;--y:60%"><i></i><svg viewBox="0 0 120 40" preserveAspectRatio="none"><polyline points="0,40 30,2 120,2" pathLength="1"/></svg><b>Força e<br>equilíbrio</b></span>
     </figcaption>
   </figure>
+  </div>
+
+  <div class="hero-prova">
+    <div class="avatares" aria-hidden="true">
+      <img src="assets/aluna-1.jpg" alt="" width="160" height="160"><img src="assets/aluna-2.jpg" alt="" width="160" height="160"><img src="assets/aluna-3.jpg" alt="" width="160" height="160"><img src="assets/aluna-4.jpg" alt="" width="160" height="160">
+    </div>
+    <p><strong>5,0 no Google</strong><br>56 avaliações de alunas e clientes</p>
+  </div>
+
+  <p class="hero-rotulo rotulo-a">Pilates terapêutico<br>Estética de resultados</p>
 </section>
 
 <!-- FAIXA -->
@@ -96,12 +114,19 @@
 
 <!-- PILATES -->
 <section class="pilates" id="pilates">
-  <header class="sec-topo">
-    <h2 class="split">Pilates que <strong>respeita o seu corpo</strong></h2>
-    <p>Quem conduz é fisioterapeuta. Cada aula parte da sua história, das suas dores e do seu ritmo, sem comparação com ninguém da turma.</p>
-  </header>
+  <div class="pil-abre">
+    <div class="pil-texto">
+      <span class="tracinho" aria-hidden="true"></span>
+      <h2 class="split">Pilates que <strong>respeita o seu corpo</strong></h2>
+      <p>Quem conduz é fisioterapeuta. Cada aula parte da sua história, das suas dores e do seu ritmo, sem comparação com ninguém da turma.</p>
+      <a class="btn-quadrado" href="#modalidades">Ver as modalidades</a>
+    </div>
+    <figure class="pil-figura">
+      <img src="assets/aluna-bola.webp" alt="Aluna sorrindo, apoiando a mão numa bola de Pilates rosa e esticando a perna" width="1100" height="893" loading="lazy">
+    </figure>
+  </div>
 
-  <div class="cartas">
+  <div class="cartas" id="modalidades">
     <article class="carta carta-alta">
       <img src="assets/barrel.jpg" alt="Aluna em alongamento no Ladder Barrel de madeira" width="900" height="1196" loading="lazy">
       <div class="carta-txt">

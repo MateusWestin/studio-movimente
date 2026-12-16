@@ -44,12 +44,22 @@ if (window.gsap) {
     const heroH1 = document.querySelector(".hero h1");
     const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
     tl.from(".topo", { yPercent: -100, duration: .8 })
-      .from(".hero .local", { x: -20, opacity: 0, duration: .6 }, "-=.4")
-      .from(palavras.get(heroH1), { yPercent: 110, duration: .9, stagger: .07 }, "-=.3")
-      .fromTo(".hero-foto .cortina", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 1.3, ease: "power4.inOut" }, "-=1")
-      .from(".hero-foto img", { scale: 1.25, duration: 1.6, ease: "power2.out" }, "<")
-      .from(".hero-sub, .hero-acoes", { y: 24, opacity: 0, duration: .7, stagger: .12 }, "-=1")
-      .from(".selo", { scale: .6, opacity: 0, duration: .7, ease: "back.out(1.8)" }, "-=.4");
+      .from(".palavra-gigante span", { yPercent: 105, duration: 1.4, ease: "power4.out" }, "-=.5")
+      .from(".hero-figura img", { y: 80, opacity: 0, duration: 1.3 }, "-=1.1")
+      .from(".hero .local", { x: -20, opacity: 0, duration: .6 }, "-=1.1")
+      .from(palavras.get(heroH1), { yPercent: 110, duration: .9, stagger: .06 }, "-=1")
+      .from(".hero-icones li", { scale: 0, duration: .5, stagger: .08, ease: "back.out(2)" }, "-=.5")
+      .from(".hero-sub, .pilula", { y: 24, opacity: 0, duration: .7, stagger: .12 }, "-=.4")
+      .from(".ponto i", { scale: 0, duration: .5, stagger: .18, ease: "back.out(3)" }, "-=.5")
+      .fromTo(".ponto polyline", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .7, stagger: .18, ease: "power2.inOut" }, "<.15")
+      .from(".ponto b", { x: -12, opacity: 0, duration: .6, stagger: .18 }, "<.35")
+      .from(".hero-prova, .hero-rotulo", { opacity: 0, y: 12, duration: .7, stagger: .1 }, "-=.6");
+
+    // Profundidade no hero: a palavra fica para trás, a aluna vem para frente
+    gsap.to(".palavra-gigante", { yPercent: 35, ease: "none",
+      scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+    gsap.to(".hero-figura", { yPercent: -6, ease: "none",
+      scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
 
     // Demais títulos: palavra por palavra ao rolar
     titulos.filter((t) => t !== heroH1).forEach((t) => {
@@ -75,6 +85,12 @@ if (window.gsap) {
         { rotationY: 0, opacity: 1, duration: 1.1, ease: "power3.out", stagger: .15 }),
     });
     gsap.set(".carta", { opacity: 0 });
+
+    // Abertura do Pilates: aluna entra rolando com a bola
+    gsap.from(".pil-figura img", { x: 120, rotation: 6, opacity: 0, duration: 1.3, ease: "power3.out",
+      scrollTrigger: { trigger: ".pil-abre", start: "top 75%" } });
+    gsap.from(".tracinho, .pil-texto p, .btn-quadrado", { y: 20, opacity: 0, duration: .7, stagger: .1,
+      scrollTrigger: { trigger: ".pil-abre", start: "top 75%" } });
 
     // Profundidade na foto da turma
     gsap.fromTo(".exp-foto img", { yPercent: -18 }, {
