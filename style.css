@@ -106,7 +106,7 @@ p { margin: 0 0 1em; }
   z-index: 0;
 }
 
-.hero-texto { position: relative; z-index: 3; padding: 7.4rem 0 0 var(--pad); width: min(620px, 50%); }
+.hero-texto { position: relative; z-index: 3; padding: 7.4rem 0 0 var(--pad); width: calc(var(--pad) + min(600px, 44vw)); }
 .hero-titulo { position: relative; }
 .local { font-weight: 500; color: var(--rosa-forte); margin-bottom: 1.1rem; display: flex; align-items: center; gap: .6rem; font-size: .95rem; }
 .local::before { content: ""; width: 28px; height: 2px; background: var(--rosa); }
@@ -137,19 +137,19 @@ p { margin: 0 0 1em; }
 .hero-cena { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
 .palavra-gigante {
   position: absolute; left: 0; right: 0; bottom: 10.5%; margin: 0; text-align: center;
-  font: 700 15.4vw/.78 var(--f-titulo); letter-spacing: -.05em; white-space: nowrap;
+  font: 700 min(15.4vw, 30svh)/.78 var(--f-titulo); letter-spacing: -.05em; white-space: nowrap;
 }
 .palavra-gigante span {
   background: linear-gradient(90deg, #EDB9C8 0%, #CD7F98 34%, #8FB4BF 66%, #2D6475 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   display: inline-block;
 }
-.hero-figura { position: absolute; margin: 0; bottom: 5%; left: 63%; height: 79%; translate: -50% 0; pointer-events: auto; }
+.hero-figura { position: absolute; margin: 0; bottom: 5%; right: max(9.5rem, calc(var(--pad) - 3vw)); height: min(68%, 46vw); aspect-ratio: 1600 / 1362; pointer-events: auto; }
 .hero-figura::before { /* sombra no piso */
-  content: ""; position: absolute; left: -6%; right: -30%; bottom: -1.2%; height: 4%;
+  content: ""; position: absolute; left: 2%; right: 2%; bottom: -2%; height: 6%;
   background: radial-gradient(closest-side, rgba(11, 40, 50, .28), transparent); z-index: -1;
 }
-.hero-figura img { height: 100%; width: auto; filter: drop-shadow(0 24px 30px rgba(11, 61, 78, .18)); }
+.hero-figura img { height: 100%; width: 100%; object-fit: contain; filter: drop-shadow(0 24px 30px rgba(11, 61, 78, .18)); }
 
 .pontos { position: absolute; inset: 0; }
 .ponto { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; }
@@ -157,10 +157,12 @@ p { margin: 0 0 1em; }
   position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: #fff;
   box-shadow: 0 0 0 5px rgba(255, 255, 255, .45), 0 0 22px 6px rgba(255, 255, 255, .9), 0 2px 8px rgba(11, 61, 78, .3);
 }
-.ponto svg { position: absolute; left: 5px; bottom: 5px; width: 120px; height: 40px; overflow: visible; }
+.ponto svg { position: absolute; left: 5px; bottom: 5px; width: var(--l, 120px); height: 40px; overflow: visible; }
+.ponto.esq svg { left: auto; right: 5px; transform: scaleX(-1); }
+.ponto.esq b { left: auto; right: calc(var(--l, 120px) + 12px); text-align: right; }
 .ponto polyline { fill: none; stroke: var(--linha-ponto); stroke-width: 1.3; vector-effect: non-scaling-stroke; }
 .ponto b {
-  position: absolute; left: 132px; bottom: 28px; white-space: nowrap;
+  position: absolute; left: calc(var(--l, 120px) + 12px); bottom: 28px; white-space: nowrap;
   font: 500 clamp(.95rem, .75rem + .55vw, 1.3rem)/1.15 var(--f-titulo); color: light-dark(rgba(11, 61, 78, .78), rgba(239, 231, 234, .85));
 }
 
@@ -178,12 +180,12 @@ p { margin: 0 0 1em; }
   .hero { min-height: 0; display: flex; flex-direction: column; }
   .hero::after { height: 9rem; }
   .hero-texto { width: auto; padding: 6.5rem 1.25rem 0; }
-  .hero-cena { position: relative; inset: auto; height: min(132vw, 640px); margin-top: .5rem; }
-  .palavra-gigante { bottom: 20%; font-size: 16.4vw; }
-  .hero-figura { bottom: 0; left: 38%; height: 100%; }
-  .ponto svg { width: 46px; height: 26px; }
-  .ponto b { left: 54px; bottom: 18px; font-size: .78rem; }
-  .ponto:first-child { display: none; }
+  .hero-cena { position: relative; inset: auto; height: min(90vw, 470px); margin-top: 1rem; }
+  .palavra-gigante { bottom: 30%; font-size: 16.4vw; }
+  .hero-figura { bottom: 3%; left: 50%; right: auto; height: auto; width: 96%; translate: -50% 0; }
+  .ponto svg { width: 40px; height: 26px; }
+  .ponto b { left: 48px; bottom: 18px; font-size: .78rem; }
+  .ponto:not(:first-child) { display: none; }
   .hero-prova { position: relative; left: auto; bottom: auto; padding: 1.1rem 1.25rem 1.6rem; }
   .hero-rotulo { display: none; }
   .pilula { flex-direction: column; align-items: stretch; gap: .4rem; padding: 6px; border-radius: 26px; width: 100%; }
