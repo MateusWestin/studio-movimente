@@ -87,7 +87,7 @@ if (window.gsap) {
     gsap.set(".carta", { opacity: 0 });
 
     // Abertura do Pilates: aluna entra rolando com a bola
-    gsap.from(".pil-figura img", { x: 120, rotation: 6, opacity: 0, duration: 1.3, ease: "power3.out",
+    gsap.from(".pil-figura img", { x: 80, rotation: 2, opacity: 0, duration: 1.3, ease: "power3.out",
       scrollTrigger: { trigger: ".pil-abre", start: "top 75%" } });
     gsap.from(".tracinho, .pil-texto p, .btn-quadrado", { y: 20, opacity: 0, duration: .7, stagger: .1,
       scrollTrigger: { trigger: ".pil-abre", start: "top 75%" } });

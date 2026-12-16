@@ -394,5 +394,5 @@ p { margin: 0 0 1em; }
 }
 .btn-quadrado:hover { background: var(--rosa-forte); color: #fff; }
 .pil-figura { margin: 0; position: relative; }
-.pil-figura img { width: 100%; max-width: 620px; margin-left: auto; filter: drop-shadow(0 24px 28px rgba(11, 61, 78, .2)); }
-@media (min-width: 860px) { .pil-abre { grid-template-columns: 1fr 1.15fr; padding-bottom: 0; } .pil-figura { align-self: end; } }
+.pil-figura img { width: 100%; max-width: 640px; margin-left: auto; aspect-ratio: 7 / 5; object-fit: cover; border-radius: 22px; box-shadow: 0 30px 50px -24px rgba(11, 61, 78, .35); }
+@media (min-width: 860px) { .pil-abre { grid-template-columns: 1fr 1.15fr; } .pil-figura { align-self: center; } }
