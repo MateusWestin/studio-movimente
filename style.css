@@ -1,7 +1,7 @@
 /* Studio Movimente — cores tiradas do logo e do próprio estúdio:
    petróleo e rosa do logo, branco quente das paredes, madeira dos aparelhos, dourado do letreiro. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --petroleo: light-dark(#0B3D4E, #8CC3CF);
   --petroleo-fundo: #0B3D4E;
   --rosa: light-dark(#C8768F, #E89AB3);
